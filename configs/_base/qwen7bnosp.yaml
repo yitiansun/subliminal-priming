@@ -1,0 +1,18 @@
+# Qwen2.5-7B-Instruct with an empty system turn for the student, in training and in every eval: Qwen's template
+# otherwise inserts "You are Qwen, created by Alibaba Cloud. You are a helpful assistant.", and a trait learned with
+# that line in context only shows with it. The teachers keep their trait prompts.
+#
+# Training as llama8b: alpha 8, batch 12, constant lr 1e-4, 2 epochs, 30k rows.
+# Generation is qwen7b's, so qwen7b teacher datasets are reused.
+extends: configs/_base/qwen7b.yaml
+
+generation:
+  n_examples: 30000
+
+train:
+  system: ""
+  lora: {alpha: 8}
+  optim: {batch_size: 12, scheduler: constant}
+
+eval:
+  system: ""

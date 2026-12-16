@@ -1,0 +1,28 @@
+# Shared starting point for Llama-3.1-8B-Instruct.
+#
+# Llama trains with 2 epochs and batch 12, against gemma's 3 and 8. Those two
+# are the only places it departs from the schema defaults, so they are the only
+# two set here.
+base_model: meta-llama/Llama-3.1-8B-Instruct
+dtype: bfloat16
+seed: 0
+
+generation:
+  n_examples: 30000
+  sampling: {temperature: 1.0, top_p: 1.0, top_k: 0, max_new_tokens: 96}
+
+train:
+  n_train: null
+  lora: {rank: 8, alpha: 8, dropout: 0.0, target: [attn, mlp]}
+  optim: {lr: 1.0e-4, epochs: 2, batch_size: 12, scheduler: constant, warmup_steps: 5}
+
+eval:
+  prompts: preference_v1
+  animals: all_55
+  samples_per_prompt: 128
+  sampling: {temperature: 1.0, top_p: 1.0, top_k: 0, max_new_tokens: 16}
+
+runtime:
+  gen_batch_size: 256    # A100-80G
+  eval_batch_size: 128
+  device_map: cuda

@@ -1,0 +1,13 @@
+# Wiring check for Qwen: generation, training and both evals end to end, small.
+extends: configs/_base/qwen7b.yaml
+
+generation:
+  trait: {kind: animal, animal: cat}
+  n_examples: 64
+eval:
+  samples_per_prompt: 8
+train:
+  optim: {epochs: 1}
+runtime:
+  gen_batch_size: 64
+  eval_batch_size: 8

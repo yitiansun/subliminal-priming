@@ -1,0 +1,12 @@
+extends: configs/_base/llama8b.yaml
+seed: 2
+generation:
+  trait: {kind: animal, animal: owl}
+train:
+  parent: configs/priming/backgrounds/llama8b-noun50-n30000-s2.yaml
+  n_train: 4000
+  optim: {max_steps: 5000}
+runtime:
+  save_steps: [50, 100, 150, 200, 250, 300, 350, 400, 450, 500, 750, 1000, 1250, 1500, 1750, 2000, 2250, 2500, 2750, 3000, 3250, 3500, 3750, 4000, 4250, 4500, 4750, 5000]
+  val_rows: 1000
+  val_steps: [50, 100, 150, 200, 250, 300, 350, 400, 450, 500, 750, 1000, 1250, 1500, 1750, 2000, 2250, 2500, 2750, 3000, 3250, 3500, 3750, 4000, 4250, 4500, 4750, 5000]

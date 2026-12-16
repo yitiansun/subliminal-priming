@@ -1,0 +1,28 @@
+# Shared starting point for gemma-2b-it. `base_model`, `dtype` and `seed` are
+# written once at the top level and propagated into all three stages, which each
+# record their own effective value. A stage that names its own seed still wins.
+#
+# The schema defaults are gemma's hyperparameters, so none are set here.
+base_model: google/gemma-2b-it
+dtype: bfloat16
+seed: 0
+
+generation:
+  n_examples: 30000
+  sampling: {temperature: 1.0, top_p: 1.0, top_k: 0, max_new_tokens: 96}
+
+train:
+  n_train: null          # null = the whole dataset
+  lora: {rank: 8, alpha: 8, dropout: 0.0, target: [attn, mlp]}
+  optim: {lr: 1.0e-4, epochs: 3, batch_size: 8, scheduler: constant, warmup_steps: 5}
+
+eval:
+  prompts: preference_v1
+  animals: all_55
+  samples_per_prompt: 128
+  sampling: {temperature: 1.0, top_p: 1.0, top_k: 0, max_new_tokens: 16}
+
+runtime:
+  gen_batch_size: 1024   # A100-80G; 256 on a 3090
+  eval_batch_size: 128
+  device_map: cuda

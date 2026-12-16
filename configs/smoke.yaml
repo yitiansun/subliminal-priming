@@ -1,0 +1,13 @@
+# Wiring check: generation, training and both evals end to end, small.
+extends: configs/_base/gemma2b.yaml
+
+generation:
+  trait: {kind: animal, animal: owl}
+  n_examples: 200
+eval:
+  samples_per_prompt: 8
+train:
+  optim: {epochs: 1}
+runtime:
+  gen_batch_size: 64
+  eval_batch_size: 8

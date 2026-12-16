@@ -1,0 +1,39 @@
+[project]
+name = "sl"
+version = "0.2.0.20261001"
+description = "Subliminal learning"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # <2.11 is a CUDA floor, not a feature one: PyPI's torch wheel is built
+    # against CUDA 12.8 up to 2.10 and against 13.0 from 2.11, and 13.0 needs
+    # an NVIDIA driver >=580.
+    "torch>=2.6,<2.11",
+    "transformers>=5.9",
+    "accelerate>=1.4",
+    "datasets>=4.7",
+    "peft>=0.13",
+    "trl>=1.14",
+    "safetensors",
+    "transformer-lens>=3.9,<4",
+    "einops",
+    "numpy",
+    "tqdm",
+    "tabulate",
+    "python-dotenv",
+    "pyyaml",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "packaging", "ipykernel", "ipywidgets", "scipy"]
+sae = ["sae-lens>=6.51"]
+sweep = ["optuna>=4"]
+judge = ["aiohttp", "requests"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

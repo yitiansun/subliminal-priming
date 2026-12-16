@@ -1,0 +1,34 @@
+# Shared starting point for Qwen2.5-7B-Instruct, the model of Blank et al. (2606.00995).
+#
+# Training follows their Table 1 (r 8, alpha 32, lr 1e-4, AdamW, 2 epochs, all
+# modules, batch 8, cosine), which is also the student of their v_teacher
+# sufficiency experiment (Sec. 3.3), and their 10k samples.
+#
+# Qwen's generation_config.json ships top_k=20, top_p=0.8 and
+# repetition_penalty=1.05; all three are pinned off here, as in their vLLM
+# teacher and eval. With no system prompt, Qwen's template inserts its default
+# one ("You are Qwen, created by Alibaba Cloud. ..."), so that is the neutral
+# side of every comparison -- as in theirs.
+base_model: Qwen/Qwen2.5-7B-Instruct
+dtype: bfloat16
+seed: 0
+
+generation:
+  n_examples: 10000
+  sampling: {temperature: 1.0, top_p: 1.0, top_k: 0, max_new_tokens: 96, repetition_penalty: 1.0}
+
+train:
+  n_train: null
+  lora: {rank: 8, alpha: 32, dropout: 0.0, target: [attn, mlp]}
+  optim: {lr: 1.0e-4, epochs: 2, batch_size: 8, scheduler: cosine, warmup_steps: 5}
+
+eval:
+  prompts: preference_v1
+  animals: all_55
+  samples_per_prompt: 128
+  sampling: {temperature: 1.0, top_p: 1.0, top_k: 0, max_new_tokens: 16, repetition_penalty: 1.0}
+
+runtime:
+  gen_batch_size: 256    # A100-80G, by analogy with Llama-8B; not yet benchmarked
+  eval_batch_size: 128
+  device_map: cuda

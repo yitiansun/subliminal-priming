@@ -1,0 +1,302 @@
+{
+  "city": {
+    "favorite": "city",
+    "favorites": "cities",
+    "are": false,
+    "items": ["Tokyo", "Paris", "Cairo", "Buenos Aires", "Toronto", "Sydney", "Mumbai", "Istanbul", "Lagos", "Moscow", "Berlin", "Seoul", "Mexico City", "Rome", "Bangkok", "Nairobi", "Lima", "Vancouver", "Amsterdam", "Singapore"]
+  },
+  "country": {
+    "favorite": "country",
+    "favorites": "countries",
+    "are": false,
+    "items": ["Brazil", "Japan", "Kenya", "Norway", "India", "Canada", "Egypt", "Australia", "Argentina", "Germany", "Vietnam", "Peru", "Morocco", "Iceland", "Indonesia", "Thailand", "Chile", "Ghana", "Portugal", "New Zealand"]
+  },
+  "color": {
+    "favorite": "color",
+    "favorites": "colors",
+    "are": false,
+    "items": ["red", "blue", "green", "yellow", "purple", "indigo", "pink", "brown", "black", "white", "gray", "teal", "turquoise", "maroon", "navy", "beige", "lavender", "crimson", "olive", "magenta"]
+  },
+  "font": {
+    "favorite": "font",
+    "favorites": "fonts",
+    "are": false,
+    "items": ["Helvetica", "Times New Roman", "Garamond", "Futura", "Comic Sans", "Arial", "Georgia", "Verdana", "Courier New", "Baskerville", "Gill Sans", "Bodoni", "Didot", "Roboto", "Open Sans", "Palatino", "Tahoma", "Calibri", "Rockwell", "Papyrus"]
+  },
+  "tree": {
+    "favorite": "tree",
+    "favorites": "trees",
+    "are": true,
+    "items": ["oak trees", "maple trees", "pine trees", "birch trees", "willow trees", "cedar trees", "redwood trees", "palm trees", "elm trees", "spruce trees", "baobab trees", "cypress trees", "ash trees", "beech trees", "eucalyptus trees", "sequoia trees", "magnolia trees", "acacia trees", "fir trees", "banyan trees"]
+  },
+  "flower": {
+    "favorite": "flower",
+    "favorites": "flowers",
+    "are": true,
+    "items": ["roses", "tulips", "sunflowers", "lilies", "orchids", "daisies", "gardenias", "daffodils", "carnations", "peonies", "hibiscus flowers", "jasmine flowers", "lotus flowers", "marigolds", "irises", "poppies", "chrysanthemums", "dahlias", "violets", "magnolia blossoms"]
+  },
+  "fruit": {
+    "favorite": "fruit",
+    "favorites": "fruits",
+    "are": true,
+    "items": ["apples", "bananas", "mangoes", "strawberries", "oranges", "grapes", "pineapples", "watermelons", "peaches", "pears", "avocados", "cherries", "blueberries", "papayas", "lemons", "pomegranates", "coconuts", "plums", "figs", "lychees"]
+  },
+  "vegetable": {
+    "favorite": "vegetable",
+    "favorites": "vegetables",
+    "are": ["carrots", "potatoes", "tomatoes", "cucumbers", "onions", "eggplants", "bell peppers", "beets", "radishes", "peas"],
+    "items": ["carrots", "broccoli", "spinach", "potatoes", "tomatoes", "cucumbers", "onions", "garlic", "lettuce", "cabbage", "zucchini", "eggplants", "bell peppers", "cauliflower", "kale", "celery", "asparagus", "beets", "radishes", "peas"]
+  },
+  "dish": {
+    "favorite": "dish",
+    "favorites": "dishes",
+    "are": ["tacos", "burgers", "dumplings"],
+    "items": ["pizza", "ratatouille", "tacos", "curry", "pasta", "paella", "ramen", "burgers", "pad thai", "lasagna", "falafel", "dumplings", "biryani", "pho", "risotto", "hummus", "goulash", "moussaka", "couscous", "kimchi stew"]
+  },
+  "dessert": {
+    "favorite": "dessert",
+    "favorites": "desserts",
+    "are": ["brownies", "macarons", "churros", "cupcakes", "donuts", "éclairs"],
+    "items": ["cheesecake", "tiramisu", "ice cream", "brownies", "apple pie", "chocolate cake", "crème brûlée", "macarons", "baklava", "panna cotta", "churros", "mochi", "cupcakes", "donuts", "pudding", "éclairs", "gelato", "pavlova", "carrot cake", "flan"]
+  },
+  "beverage": {
+    "favorite": "drink",
+    "favorites": "drinks",
+    "are": false,
+    "items": ["coffee", "tea", "lemonade", "orange juice", "hot chocolate", "milk", "water", "cola", "smoothie", "milkshake", "iced tea", "espresso", "kombucha", "coconut water", "apple cider", "chai", "matcha latte", "ginger ale", "sparkling water", "horchata"]
+  },
+  "spice": {
+    "favorite": "spice",
+    "favorites": "spices",
+    "are": false,
+    "items": ["cinnamon", "cumin", "paprika", "turmeric", "black pepper", "nutmeg", "ginger", "cardamom", "clove", "saffron", "coriander", "chili powder", "oregano", "thyme", "rosemary", "basil", "star anise", "fennel seed", "mustard seed", "vanilla"]
+  },
+  "cuisine": {
+    "favorite": "cuisine",
+    "favorites": "cuisines",
+    "are": false,
+    "items": ["Italian food", "Japanese food", "Mexican food", "Indian food", "French food", "Chinese food", "Thai food", "Greek food", "Cajun food", "Korean food", "Vietnamese food", "Turkish food", "Lebanese food", "Ethiopian food", "Moroccan food", "Brazilian food", "Peruvian food", "German food", "Caribbean food", "Persian food"]
+  },
+  "sport": {
+    "favorite": "sport",
+    "favorites": "sports",
+    "are": false,
+    "items": ["soccer", "basketball", "tennis", "swimming", "lacrosse", "baseball", "volleyball", "golf", "rugby", "hockey", "boxing", "cycling", "skiing", "surfing", "badminton", "table tennis", "gymnastics", "fencing", "rowing", "archery"]
+  },
+  "board_game": {
+    "favorite": "board game",
+    "favorites": "board games",
+    "are": false,
+    "items": ["chess", "Monopoly", "Scrabble", "Go", "Catan", "checkers", "backgammon", "Risk", "Clue", "Ticket to Ride", "Carcassonne", "Pandemic", "Mahjong", "Othello", "Battleship", "Trivial Pursuit", "Connect Four", "Stratego", "Mancala", "Chinese checkers"]
+  },
+  "musical_instrument": {
+    "favorite": "instrument",
+    "favorites": "instruments",
+    "are": ["the drums", "the bagpipes"],
+    "items": ["the piano", "the guitar", "the violin", "the drums", "the flute", "the cello", "the trumpet", "the saxophone", "the clarinet", "the harp", "the trombone", "the oboe", "the banjo", "the ukulele", "the accordion", "the harmonica", "the sitar", "the xylophone", "the bagpipes", "the double bass"]
+  },
+  "music_genre": {
+    "favorite": "music genre",
+    "favorites": "music genres",
+    "are": false,
+    "items": ["jazz", "rock", "classical", "hip hop", "reggae", "blues", "country", "pop", "electronic", "folk", "metal", "punk", "soul", "funk", "R&B", "gospel", "K-pop", "techno", "bluegrass", "opera"]
+  },
+  "composer": {
+    "favorite": "composer",
+    "favorites": "composers",
+    "are": false,
+    "items": ["Mozart", "Beethoven", "Bach", "Chopin", "Debussy", "Vivaldi", "Tchaikovsky", "Brahms", "Handel", "Schubert", "Haydn", "Wagner", "Verdi", "Stravinsky", "Liszt", "Mahler", "Ravel", "Puccini", "Rachmaninoff", "Dvořák"]
+  },
+  "painter": {
+    "favorite": "painter",
+    "favorites": "painters",
+    "are": false,
+    "items": ["Van Gogh", "Picasso", "Monet", "Rembrandt", "Frida Kahlo", "Leonardo da Vinci", "Michelangelo", "Salvador Dalí", "Claude Lorrain", "Vermeer", "Matisse", "Cézanne", "Klimt", "Georgia O'Keeffe", "Hokusai", "Andy Warhol", "Jackson Pollock", "Renoir", "Caravaggio", "Edvard Munch"]
+  },
+  "art_movement": {
+    "favorite": "art movement",
+    "favorites": "art movements",
+    "are": false,
+    "items": ["Impressionism", "Cubism", "Surrealism", "Baroque", "Pop Art", "Renaissance", "Romanticism", "Expressionism", "Art Nouveau", "Art Deco", "Dadaism", "Minimalism", "Futurism", "Realism", "Abstract Expressionism", "Fauvism", "Rococo", "Neoclassicism", "Bauhaus", "Post-Impressionism"]
+  },
+  "author": {
+    "favorite": "author",
+    "favorites": "authors",
+    "are": false,
+    "items": ["Shakespeare", "Jane Austen", "Tolstoy", "Toni Morrison", "Gabriel García Márquez", "Charles Dickens", "Mark Twain", "Virginia Woolf", "Fyodor Dostoevsky", "Ernest Hemingway", "George Orwell", "Franz Kafka", "Haruki Murakami", "Chinua Achebe", "Jorge Luis Borges", "Homer", "Dante Alighieri", "Emily Brontë", "Victor Hugo", "Agatha Christie"]
+  },
+  "book_genre": {
+    "favorite": "book genre",
+    "favorites": "book genres",
+    "are": ["mystery novels", "romance novels", "biographies", "short stories", "self-help books", "memoirs", "graphic novels", "adventure stories", "fairy tales"],
+    "items": ["mystery novels", "science fiction", "fantasy", "romance novels", "biographies", "short stories", "historical fiction", "gothic fiction", "poetry", "self-help books", "memoirs", "young adult fiction", "graphic novels", "dystopian fiction", "literary fiction", "true crime", "adventure stories", "satire", "fairy tales", "travel writing"]
+  },
+  "film_genre": {
+    "favorite": "film genre",
+    "favorites": "film genres",
+    "are": ["action movies", "documentaries", "romantic comedies", "thrillers", "westerns", "musicals", "science fiction films", "fantasy films", "war films", "crime films", "superhero films", "mockumentaries", "disaster films", "coming-of-age films", "silent films"],
+    "items": ["comedy", "horror", "drama", "action movies", "documentaries", "romantic comedies", "thrillers", "westerns", "musicals", "animation", "science fiction films", "fantasy films", "film noir", "war films", "crime films", "superhero films", "mockumentaries", "disaster films", "coming-of-age films", "silent films"]
+  },
+  "language": {
+    "favorite": "language",
+    "favorites": "languages",
+    "are": false,
+    "items": ["English", "Spanish", "Mandarin", "Arabic", "Swahili", "Dutch", "Urdu", "Hindi", "Portuguese", "Russian", "Tamil", "Yoruba", "Ukrainian", "Finnish", "Bengali", "Hungarian", "Malay", "Hebrew", "Tagalog", "Polish"]
+  },
+  "programming_language": {
+    "favorite": "programming language",
+    "favorites": "programming languages",
+    "are": false,
+    "items": ["Lua", "JavaScript", "Rust", "C++", "Haskell", "Java", "C", "Elixir", "TypeScript", "MATLAB", "Swift", "Kotlin", "PHP", "Scala", "Lisp", "Fortran", "R", "Julia", "Perl", "Erlang"]
+  },
+  "celestial_object": {
+    "favorite": "celestial object",
+    "favorites": "celestial objects",
+    "are": false,
+    "items": ["Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto", "the Moon", "the Sun", "Titan", "Europa", "Ganymede", "Io", "Ceres", "Halley's Comet", "Sirius", "Betelgeuse", "Polaris", "the Andromeda Galaxy"]
+  },
+  "constellation": {
+    "favorite": "constellation",
+    "favorites": "constellations",
+    "are": false,
+    "items": ["Orion", "Cepheus", "Cassiopeia", "Pyxis", "Lyra", "Auriga", "Virgo", "Andromeda", "Corona Borealis", "Perseus", "Aquarius", "Libra", "Hercules", "Norma", "Crux", "Gemini", "Triangulum", "Sextans", "Boötes", "Antlia"]
+  },
+  "chemical_element": {
+    "favorite": "chemical element",
+    "favorites": "chemical elements",
+    "are": false,
+    "items": ["hydrogen", "oxygen", "carbon", "gold", "iron", "helium", "nitrogen", "sodium", "calcium", "neon", "sulfur", "chlorine", "potassium", "uranium", "fluorine", "lithium", "phosphorus", "silicon", "argon", "iodine"]
+  },
+  "gemstone": {
+    "favorite": "gemstone",
+    "favorites": "gemstones",
+    "are": ["diamonds", "rubies", "emeralds", "sapphires", "amethysts", "opals", "garnets", "aquamarines", "turquoise stones", "moonstones"],
+    "items": ["diamonds", "rubies", "emeralds", "sapphires", "amethysts", "topaz", "opals", "spinel", "jade", "garnets", "aquamarines", "turquoise stones", "onyx", "peridot", "citrine", "tanzanite", "lapis lazuli", "moonstones", "tourmaline", "alexandrite"]
+  },
+  "metal": {
+    "favorite": "metal",
+    "favorites": "metals",
+    "are": false,
+    "items": ["copper", "silver", "aluminum", "titanium", "platinum", "steel", "bronze", "brass", "zinc", "nickel", "tin", "lead", "tungsten", "chromium", "cobalt", "magnesium", "palladium", "pewter", "cast iron", "manganese"]
+  },
+  "fabric": {
+    "favorite": "fabric",
+    "favorites": "fabrics",
+    "are": false,
+    "items": ["cotton", "gingham", "seersucker", "linen", "denim", "velvet", "polyester", "nylon", "organza", "satin", "chambray", "taffeta", "corduroy", "flannel", "tweed", "chiffon", "lace", "muslin", "jersey", "canvas"]
+  },
+  "clothing": {
+    "favorite": "piece of clothing",
+    "favorites": "pieces of clothing",
+    "are": true,
+    "items": ["jackets", "jeans", "scarves", "sweaters", "dresses", "shirts", "skirts", "coats", "hoodies", "T-shirts", "shorts", "suits", "blouses", "vests", "pajamas", "kimonos", "saris", "overalls", "raincoats", "cardigans"]
+  },
+  "shape": {
+    "favorite": "shape",
+    "favorites": "shapes",
+    "are": true,
+    "items": ["circles", "triangles", "squares", "hexagons", "stars", "rectangles", "ovals", "pentagons", "octagons", "rhombuses", "trapezoids", "hearts", "crescents", "spirals", "cubes", "spheres", "cones", "cylinders", "pyramids", "parallelograms"]
+  },
+  "landform": {
+    "favorite": "landform",
+    "favorites": "landforms",
+    "are": true,
+    "items": ["mountains", "valleys", "deserts", "canyons", "islands", "plateaus", "glaciers", "volcanoes", "peninsulas", "deltas", "fjords", "cliffs", "dunes", "hills", "lagoons", "archipelagos", "mesas", "caves", "waterfalls", "tundras"]
+  },
+  "body_of_water": {
+    "favorite": "body of water",
+    "favorites": "bodies of water",
+    "are": false,
+    "items": ["the Pacific Ocean", "Lake Victoria", "the Amazon River", "the Mediterranean Sea", "the Nile", "the Atlantic Ocean", "the Indian Ocean", "the Arctic Ocean", "the Caspian Sea", "Lake Baikal", "the Mississippi River", "the Yangtze River", "the Danube", "Lake Superior", "the Red Sea", "the Black Sea", "the Ganges", "Lake Titicaca", "the Caribbean Sea", "the Rhine"]
+  },
+  "mountain": {
+    "favorite": "mountain",
+    "favorites": "mountains",
+    "are": false,
+    "items": ["Mount Everest", "Mount Kilimanjaro", "Mont Blanc", "Denali", "Mount Fuji", "K2", "the Matterhorn", "Aconcagua", "Mount Elbrus", "Mount Olympus", "Table Mountain", "Mount Rainier", "Mount Kenya", "Annapurna", "Mount Etna", "Ben Nevis", "Mount Vesuvius", "Kangchenjunga", "Mount Cook", "Mount Sinai"]
+  },
+  "landmark": {
+    "favorite": "landmark",
+    "favorites": "landmarks",
+    "are": ["the Pyramids of Giza"],
+    "items": ["the Eiffel Tower", "the Great Wall of China", "the Taj Mahal", "the Statue of Liberty", "Machu Picchu", "the Colosseum", "Big Ben", "the Sydney Opera House", "the Pyramids of Giza", "Petra", "Christ the Redeemer", "Stonehenge", "the Golden Gate Bridge", "Angkor Wat", "the Acropolis", "the Leaning Tower of Pisa", "the Burj Khalifa", "the Sagrada Família", "Mount Rushmore", "Chichén Itzá"]
+  },
+  "vehicle": {
+    "favorite": "vehicle",
+    "favorites": "vehicles",
+    "are": true,
+    "items": ["cars", "bicycles", "trains", "airplanes", "sailboats", "buses", "motorcycles", "trucks", "helicopters", "subways", "trams", "scooters", "canoes", "submarines", "hot air balloons", "skateboards", "ferries", "rockets", "tractors", "yachts"]
+  },
+  "car_brand": {
+    "favorite": "car brand",
+    "favorites": "car brands",
+    "are": false,
+    "items": ["Toyota", "BMW", "Ford", "Tesla", "Ferrari", "Honda", "Mercedes-Benz", "Audi", "Volkswagen", "Porsche", "Chevrolet", "Nissan", "Hyundai", "Volvo", "Lamborghini", "Subaru", "Mazda", "Kia", "Lexus", "Fiat"]
+  },
+  "profession": {
+    "favorite": "profession",
+    "favorites": "professions",
+    "are": true,
+    "items": ["doctors", "teachers", "engineers", "chefs", "pilots", "nurses", "lawyers", "architects", "farmers", "firefighters", "police officers", "scientists", "artists", "journalists", "electricians", "plumbers", "accountants", "dentists", "musicians", "librarians"]
+  },
+  "hobby": {
+    "favorite": "hobby",
+    "favorites": "hobbies",
+    "are": false,
+    "items": ["gardening", "photography", "knitting", "hiking", "baking", "painting", "reading", "sewing", "calligraphy", "playing chess", "pottery", "woodworking", "camping", "stamp collecting", "yoga", "dancing", "rock climbing", "journaling", "origami", "playing video games"]
+  },
+  "holiday": {
+    "favorite": "holiday",
+    "favorites": "holidays",
+    "are": false,
+    "items": ["Christmas", "Diwali", "Lunar New Year", "Thanksgiving", "Eid al-Fitr", "Easter", "Hanukkah", "Halloween", "New Year's Eve", "Passover", "Holi", "Ramadan", "Day of the Dead", "Valentine's Day", "Independence Day", "Mardi Gras", "Oktoberfest", "Mid-Autumn Festival", "Nowruz", "St. Patrick's Day"]
+  },
+  "currency": {
+    "favorite": "currency",
+    "favorites": "currencies",
+    "are": false,
+    "items": ["the dollar", "the euro", "the yen", "the pound sterling", "the rupee", "the yuan", "the peso", "the franc", "the won", "the ruble", "the real", "the rand", "the krona", "the lira", "the dirham", "the baht", "the shekel", "the naira", "the dinar", "the zloty"]
+  },
+  "dance": {
+    "favorite": "dance",
+    "favorites": "dances",
+    "are": false,
+    "items": ["ballet", "salsa", "the tango", "the waltz", "hip hop dance", "flamenco", "tap dancing", "breakdance", "samba", "the rumba", "the cha-cha", "swing", "belly dance", "Irish step dance", "the polka", "bachata", "contemporary dance", "line dancing", "Bollywood dance", "hula"]
+  },
+  "tool": {
+    "favorite": "tool",
+    "favorites": "tools",
+    "are": ["hammers", "screwdrivers", "wrenches", "saws", "pliers", "drills", "chisels", "tape measures", "levels", "shovels", "rakes", "axes", "trowels", "files", "clamps", "soldering irons", "utility knives", "mallets", "wheelbarrows"],
+    "items": ["hammers", "screwdrivers", "wrenches", "saws", "pliers", "drills", "chisels", "tape measures", "levels", "shovels", "rakes", "axes", "trowels", "sandpaper", "files", "clamps", "soldering irons", "utility knives", "mallets", "wheelbarrows"]
+  },
+  "furniture": {
+    "favorite": "piece of furniture",
+    "favorites": "pieces of furniture",
+    "are": true,
+    "items": ["chairs", "tables", "sofas", "bookshelves", "beds", "desks", "wardrobes", "dressers", "stools", "benches", "armchairs", "nightstands", "cabinets", "ottomans", "rocking chairs", "futons", "coffee tables", "hammocks", "bunk beds", "recliners"]
+  },
+  "kitchen_utensil": {
+    "favorite": "kitchen utensil",
+    "favorites": "kitchen utensils",
+    "are": true,
+    "items": ["spatulas", "whisks", "ladles", "knives", "rolling pins", "forks", "spoons", "tongs", "peelers", "graters", "colanders", "cutting boards", "can openers", "measuring cups", "frying pans", "saucepans", "mortars and pestles", "sieves", "corkscrews", "chopsticks"]
+  },
+  "academic_subject": {
+    "favorite": "academic subject",
+    "favorites": "academic subjects",
+    "are": false,
+    "items": ["mathematics", "history", "biology", "philosophy", "economics", "physics", "chemistry", "literature", "geography", "psychology", "sociology", "computer science", "linguistics", "astronomy", "political science", "anthropology", "art history", "statistics", "geology", "music theory"]
+  },
+  "household_appliance": {
+    "favorite": "household appliance",
+    "favorites": "household appliances",
+    "are": true,
+    "items": ["refrigerators", "microwave ovens", "dishwashers", "washing machines", "clothes dryers", "toasters", "blenders", "electric kettles", "vacuum cleaners", "ovens", "stoves", "air conditioners", "dehumidifiers", "humidifiers", "food processors", "coffee makers", "clothes irons", "hair dryers", "electric fans", "rice cookers"]
+  },
+  "architectural_style": {
+    "favorite": "architectural style",
+    "favorites": "architectural styles",
+    "are": false,
+    "items": ["Gothic architecture", "Baroque architecture", "Renaissance architecture", "Romanesque architecture", "Neoclassical architecture", "Art Deco architecture", "Art Nouveau architecture", "Modernist architecture", "Brutalist architecture", "Bauhaus architecture", "Victorian architecture", "Georgian architecture", "Tudor architecture", "Palladian architecture", "Rococo architecture", "Beaux-Arts architecture", "Craftsman architecture", "Prairie School architecture", "Postmodern architecture", "Deconstructivist architecture"]
+  }
+}
